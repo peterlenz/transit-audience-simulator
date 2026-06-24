@@ -1,0 +1,21 @@
+# Data files (large, downloaded at runtime)
+data/*.zip
+data/*.duckdb
+data/*.shp
+data/*.dbf
+data/*.shx
+data/*.prj
+data/*.cpg
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Streamlit
+.streamlit/
+
+# OS
+.DS_Store
